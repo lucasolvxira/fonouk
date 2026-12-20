@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Rastreamento (Utmify/pixel): o Lucas cola aqui o script dele quando for publicar. Nao inventar ID. -->
+<title>Visual Speech Sound Atlas: 120 visual pages for speech sound therapy</title>
+<meta name="description" content="120 visual pages to help children with tricky speech sounds, step by step. Mouth pictures, listening games, minimal pairs and sound checks, made for British English. Instant PDF download.">
+<link rel="preload" as="image" href="./assets/s/mockup-hero.webp" fetchpriority="high">
+<style>
+:root{--red:#b91c1c;--ink:#1f2a44;--petrol:#0b3b4f;--petrol-2:#0f5266;--teal:#0e7490;--sun:#ffc94d;--coral:#e0533d;--cta:#15803d;--cta-d:#106431;--soft:#eef6f8;--muted:#5b6779}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--red);color:#fff;text-align:center;font-size:clamp(.78rem,3.2vw,.9rem);font-weight:800;letter-spacing:.05em;line-height:1.35;text-transform:uppercase;padding:10px 12px}
+section{padding:34px 0}
+.dark{background:linear-gradient(160deg,var(--petrol),var(--petrol-2));color:#fff}
+h1,h2,h3{line-height:1.14;font-weight:800;letter-spacing:-.018em;font-family:"Avenir Next",system-ui,-apple-system,"Segoe UI Variable Display","Segoe UI",Roboto,sans-serif}
+h2{font-size:clamp(1.5rem,4.6vw,2.2rem);text-align:center;text-wrap:balance}
+h2 em{font-style:normal;color:var(--teal)}
+.dark h2 em{color:var(--sun)}
+.lead{max-width:660px;margin:12px auto 0;text-align:center;color:var(--muted);text-wrap:balance}
+.dark .lead{color:#cfe4ea}
+.btn{display:block;width:fit-content;max-width:100%;margin:18px auto 0;background:var(--cta);color:#fff;text-decoration:none;text-align:center;font-weight:800;padding:16px 30px;border-radius:12px;box-shadow:0 5px 0 var(--cta-d);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.shot:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+.grid-bg,.hero,.soft{background-color:#f3f8f9;background-image:linear-gradient(rgba(14,116,144,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(14,116,144,.07) 1px,transparent 1px);background-size:30px 30px}
+.hero{padding:16px 0 28px;text-align:center}
+.badge{display:inline-block;background:#fff;border:1px solid #d7e7ec;border-radius:999px;padding:7px 15px;font-size:.78rem;font-weight:700;color:var(--petrol-2)}
+.kicker{margin-top:12px;font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(1.55rem,5.4vw,2.75rem);text-transform:uppercase;margin:8px auto 0;max-width:900px;text-wrap:balance}
+h1 span{color:var(--teal)}
+.sub{max-width:720px;margin:10px auto 0;font-size:clamp(1rem,2.4vw,1.15rem);font-weight:600;text-wrap:balance}
+.sub2{max-width:620px;margin:6px auto 0;color:var(--muted)}
+.hero-img{width:min(760px,100%);height:auto;margin:14px auto 0;aspect-ratio:1400/1064}
+.ticks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-top:14px;font-size:.84rem;font-weight:600;color:var(--muted);list-style:none}
+.ticks li::before{content:"✓ ";color:var(--cta);font-weight:800}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:760px;margin:18px auto 0}
+.nums div{background:#fff;border:1px solid #d7e7ec;border-radius:14px;padding:10px 6px}
+.nums b{display:block;font-size:clamp(1.3rem,5vw,1.8rem);color:var(--teal);line-height:1}
+.nums span{display:block;margin-top:4px;font-size:.72rem;font-weight:700;color:var(--muted);line-height:1.25}
+
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 18px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.shot{flex:0 0 min(72%,270px);scroll-snap-align:center;border:0;padding:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in;box-shadow:0 10px 26px rgba(0,0,0,.3);aspect-ratio:1100/1555}
+.shot img{width:100%;height:100%;object-fit:cover}
+.hint{text-align:center;font-size:.8rem;color:#cfe4ea}
+
+.steps{display:grid;gap:10px;margin-top:20px}
+.step{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:#fff;border:1px solid #dfeaee;border-radius:16px;padding:12px;box-shadow:0 6px 18px rgba(11,59,79,.07)}
+.step .shot{flex:none;box-shadow:0 4px 12px rgba(0,0,0,.18);border-radius:9px}
+.step small{display:block;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.step h3{font-size:1.02rem;margin:3px 0 5px}
+.step p{font-size:.9rem;color:var(--muted);line-height:1.45}
+.step b.n{display:block;margin-top:6px;font-size:.78rem;color:var(--teal)}
+
+.cards{display:grid;gap:10px;margin-top:20px}
+.card{background:#fff;color:var(--ink);border-radius:16px;padding:14px;border:1px solid #dfeaee}
+.card h3{font-size:1rem;margin-bottom:6px}
+.card p{font-size:.91rem;color:var(--muted)}
+.card i{font-style:normal;font-size:1.5rem;display:block;margin-bottom:6px}
+.answer{text-align:center;font-weight:800;margin-top:26px;color:var(--sun)}
+
+.box{max-width:620px;margin:20px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:16px;box-shadow:0 16px 40px rgba(0,0,0,.28)}
+.pill{display:block;width:fit-content;margin:0 auto 14px;background:var(--sun);border-radius:999px;padding:7px 16px;font-size:.78rem;font-weight:800}
+.box>img{border-radius:14px;width:min(300px,80%);margin:0 auto;aspect-ratio:800/1131}
+.box h3{text-align:center;font-size:1.2rem;margin-top:16px}
+.list{list-style:none;margin-top:14px}
+.list li{position:relative;padding:7px 0 7px 28px;border-top:1px solid #e8eff2;font-size:.93rem}
+.list li::before{content:"✓";position:absolute;left:3px;color:var(--cta);font-weight:800}
+.list li.bonus{color:var(--cta-d);font-weight:700}
+.list ul{list-style:none;margin-top:4px}
+.list ul li{border:0;padding:2px 0 2px 18px;font-size:.84rem;color:var(--cta-d);font-weight:600}
+.list ul li::before{content:"+";left:2px}
+.list li.off{color:#9aa5b3}
+.list li.off::before{content:"–";color:#9aa5b3}
+
+.cover{border-radius:12px;overflow:hidden;margin-bottom:14px;background:#eef6f8;aspect-ratio:700/990}
+.cover img{width:100%;height:100%;object-fit:cover}
+.incl{display:block;margin-top:auto;background:#e6f5ea;color:var(--cta-d);border:1px solid #b8e2c4;border-radius:10px;padding:8px 12px;font-size:.8rem;font-weight:800;text-align:center}
+.incl::before{content:"✓ "}
+.cards.bon .card{display:flex;flex-direction:column}
+.cards.bon .card p{margin-bottom:12px}
+.cards.bon h3 span{display:block;font-size:.74rem;letter-spacing:.1em;color:var(--teal);margin-bottom:3px}
+.allin{max-width:620px;margin:20px auto 0;background:#e6f5ea;border:2px solid #b8e2c4;border-radius:18px;padding:16px;text-align:center}
+.allin b{display:block;font-size:1.12rem;color:var(--cta-d)}
+.allin p{margin-top:4px;color:var(--ink);font-size:.93rem}
+.strip{background:var(--teal);color:#fff;text-align:center;padding:16px 0}
+.strip b{display:block;font-size:clamp(1.05rem,3.8vw,1.3rem);line-height:1.25}
+.strip p{margin-top:4px;font-size:.9rem;color:#e0f2f6;text-wrap:balance}
+
+.fit{display:grid;gap:12px;margin-top:20px}
+.fit>div{border-radius:16px;padding:16px;border:2px solid #dfeaee;background:#fff}
+.fit h3{font-size:1.05rem;margin-bottom:8px}
+.fit .yes{border-color:#b8e2c4}.fit .no{border-color:#f0d0cb}
+.fit ul{list-style:none}
+.fit li{position:relative;padding:5px 0 5px 24px;font-size:.92rem;color:var(--muted)}
+.fit .yes li::before{content:"✓";position:absolute;left:2px;color:var(--cta);font-weight:800}
+.fit .no li::before{content:"×";position:absolute;left:3px;color:var(--red);font-weight:800}
+
+.uk3{display:grid;gap:10px;margin-top:20px}
+.uk3 .card{border-top:4px solid var(--teal)}
+
+.plan{position:relative;max-width:560px;margin:26px auto 0;background:#fff;color:var(--ink);border-radius:22px;padding:22px 16px 18px;border:3px solid var(--sun);box-shadow:0 0 0 5px rgba(255,201,77,.22),0 18px 46px rgba(0,0,0,.34)}
+.tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--sun);color:var(--ink);letter-spacing:.08em;box-shadow:0 4px 12px rgba(0,0,0,.2);border-radius:999px;padding:6px 16px;font-size:.74rem;font-weight:800;white-space:nowrap}
+.plan h3{text-align:center;text-transform:uppercase;letter-spacing:.06em;font-size:1.05rem}
+.plan .pimg{width:100%;margin:14px auto 0;border-radius:14px;aspect-ratio:800/647}
+.price{text-align:center;font-size:3.2rem;font-weight:800;line-height:1;margin-top:18px}
+.once{text-align:center;font-size:.8rem;color:var(--muted);margin-top:6px}
+.plan .btn{width:100%;margin-top:18px}
+.secure{text-align:center;font-size:.8rem;color:var(--muted);margin-top:12px}
+.secure::before{content:"🔒 "}
+.vat{text-align:center;font-size:.78rem;color:#cfe4ea;margin-top:18px}
+.miniguar{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px;font-size:.84rem;font-weight:700;color:var(--cta-d)}
+.miniguar svg{flex:none}
+
+.guar{max-width:680px;margin:0 auto;text-align:center;border:2px solid var(--sun);border-radius:22px;padding:20px 16px}
+.seal{width:150px;height:150px;margin:0 auto 12px}
+.guar p{margin-top:10px;color:var(--muted)}
+.faq{max-width:760px;margin:20px auto 0;display:grid;gap:8px}
+details{background:#fff;border:1px solid #dfeaee;border-radius:14px;padding:0 16px}
+summary{cursor:pointer;font-weight:700;padding:12px 0}
+details p{padding:0 0 16px;color:var(--muted);font-size:.93rem}
+footer{background:#0a2633;color:#a9c0c9;padding:34px 0;font-size:.78rem;text-align:center}
+footer b{color:#fff}
+footer p{max-width:760px;margin:10px auto 0}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px}
+footer a{color:#cfe4ea}
+
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,720px);max-height:94vh;margin:auto}
+dialog::backdrop{background:rgba(5,18,25,.88)}
+dialog img{max-height:86vh;margin:0 auto;border-radius:10px}
+dialog button{display:block;margin:10px auto 0;background:#fff;color:var(--ink);border:0;border-radius:999px;padding:9px 22px;font-weight:700;cursor:pointer}
+
+#preco{scroll-margin-top:14px}
+.plan.chama{animation:chama 1.1s ease-out 2}
+@keyframes chama{0%{box-shadow:0 0 0 0 rgba(255,201,77,.95)}100%{box-shadow:0 0 0 18px rgba(255,201,77,0)}}
+.carr{position:relative}
+.seta{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:0;background:var(--sun);color:var(--ink);font-size:1.7rem;line-height:1;font-weight:800;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.35);display:grid;place-items:center;padding:0 0 4px}
+.seta.ant{left:8px}.seta.prox{right:8px}
+.seta:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){
+  a.btn{animation:pulsa 2s ease-in-out infinite;position:relative;overflow:hidden}
+  a.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);animation:brilho 2.8s ease-in-out infinite;pointer-events:none}
+  .rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+  .rv.lado{transform:translateX(-26px)}
+  .rv.in{opacity:1;transform:none}
+}
+@keyframes pulsa{50%{transform:scale(1.045)}}
+@keyframes brilho{55%,100%{left:130%}}
+@media(min-width:900px){.hero h1{font-size:2.35rem}}
+@media(min-width:760px){
+  .steps{grid-template-columns:1fr 1fr}
+  .cards.c3,.uk3{grid-template-columns:repeat(3,1fr)}
+  .fit{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Practice material for speech and language therapists · British English</div>
+
+<!-- 1. TOPO -->
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">🔒 100% secure checkout</span>
+    <p class="kicker">Visual Speech Sound Atlas</p>
+    <h1>120 visual pages to help children with <span>tricky speech sounds</span>, step by step</h1>
+    <p class="sub">Mouth pictures, listening games, minimal pairs, phonological awareness and sound checks. Made for British English.</p>
+    <p class="sub2">For the clinic and for home. Open a page, print it or show it on a tablet, and start.</p>
+    <img class="hero-img" src="./assets/s/mockup-hero.webp" width="900" height="684" alt="The Visual Speech Sound Atlas: a printed book with sample pages, shown on paper, a tablet and a phone" fetchpriority="high">
+    <div class="nums">
+      <div><b>120</b><span>visual pages</span></div>
+      <div><b>12</b><span>mouth cut-aways</span></div>
+      <div><b>6</b><span>bonus resources</span></div>
+    </div>
+    <a class="btn" href="#preco">Get the Atlas</a>
+    <ul class="ticks">
+      <li>Instant PDF download</li>
+      <li>14-day money-back guarantee</li>
+      <li>One payment, no subscription</li>
+    </ul>
+  </div>
+</header>
+
+<!-- 2. DEMONSTRACAO -->
+<section class="dark" id="inside">
+  <div class="wrap">
+    <h2>See the pages <em>from the inside</em></h2>
+    <p class="lead">Real pages from the atlas. Each one answers a question that comes up in a session or at home.</p>
+  </div>
+  <div class="carr">
+    <div class="rail" id="rail"></div>
+    <button class="seta ant" type="button" aria-label="Previous page">‹</button>
+    <button class="seta prox" type="button" aria-label="Next page">›</button>
+  </div>
+  <p class="hint">Tap a page to see it large.</p>
+  <div class="wrap"><a class="btn" href="#preco">Yes, I want all 120 pages</a></div>
+</section>
+
+<!-- 3. MECANISMO -->
+<section class="soft">
+  <div class="wrap">
+    <h2>From the first sound check <em>to everyday speech</em></h2>
+    <p class="lead">The atlas follows the route you take in therapy. Five page types, one thread.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<!-- 4. IDENTIFICACAO -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Does this sound familiar?</h2>
+    <div class="cards c3">
+      <div class="card"><i>🔍</i><h3>You keep searching</h3><p>You have downloaded so much, but nothing fits the sound you are working on today.</p></div>
+      <div class="card"><i>🇬🇧</i><h3>Mostly American</h3><p>So many resources use American words and pictures. Your children say biscuit, lorry and wellies.</p></div>
+      <div class="card"><i>👄</i><h3>Hard to explain</h3><p>You know where the tongue goes. But how do you show that to a five-year-old?</p></div>
+      <div class="card"><i>🌙</i><h3>Planning at night</h3><p>After a long day, you sit down and put tomorrow's material together.</p></div>
+      <div class="card"><i>💬</i><h3>It works in the word, not in speech</h3><p>The sound comes when the child repeats. When they chat freely, the old sound is back.</p></div>
+      <div class="card"><i>🏠</i><h3>"Please practise at home"</h3><p>Parents hear that a lot. But with what, for how long and in which order?</p></div>
+    </div>
+    <p class="answer">That is exactly what the atlas is for.</p>
+  </div>
+</section>
+
+<!-- 4b. BRITISH ENGLISH -->
+<section>
+  <div class="wrap">
+    <h2>Built for <em>British English</em>, not converted from American</h2>
+    <p class="lead">The sounds, the words and the pictures are the ones your children actually use.</p>
+    <div class="uk3">
+      <div class="card"><h3>British words and pictures</h3><p>Lorry, biscuit, wellies, trousers. Practice words and scenes that look like a British classroom and high street.</p></div>
+      <div class="card"><h3>Accent notes for SLTs</h3><p>A page explains accent points, such as the missing final r in car or door, so you can decide what is a difference and what is a target.</p></div>
+      <div class="card"><h3>Sounds of English</h3><p>Built around the sounds English children find tricky: s, sh, ch, th, k and g, r, l, f and the common patterns, from fronting to blends.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. O QUE VEM -->
+<section class="soft">
+  <div class="wrap">
+    <h2>Everything you <em>receive</em></h2>
+    <div class="box" style="box-shadow:0 14px 38px rgba(11,59,79,.18);border:1px solid #dfeaee">
+      <span class="pill">⚡ One pack · Instant access</span>
+      <img src="./assets/s/mockup-atlas.webp" width="800" height="1131" alt="Visual Speech Sound Atlas cover" loading="lazy">
+      <h3>Visual Speech Sound Atlas</h3>
+      <ul class="list">
+        <li><b>60 sound cards:</b> the mouth, Not this / Try this, four steps and practice words</li>
+        <li><b>20 listening and minimal-pair pages</b></li>
+        <li><b>10 phonological awareness pages:</b> rhyme, syllables, first and last sounds</li>
+        <li><b>6 pattern pages:</b> blends, missing end sounds and small syllables</li>
+        <li><b>6 scenes</b> to practise a sound in a picture</li>
+        <li><b>6 sound checks</b> to fill in with a pen</li>
+        <li><b>4 home sheets</b> for parents</li>
+        <li><b>4 SLT tools:</b> progress tracker and session plan</li>
+        <li><b>4 overviews:</b> mouth map, index, how to use and accent notes</li>
+        <li>Print on A4 or show it on a tablet. PDF files, yours to keep.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. BONUS -->
+<section>
+  <div class="wrap">
+    <h2>6 extra bonus resources for your sessions <em>at no extra cost</em></h2>
+    <p class="lead">Save preparation time and add ready-to-use material to your therapy.</p>
+    <div class="cards c3 bon">
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-01.webp" width="700" height="990" alt="Bonus 01: 20 Quick Fixes for Tricky Sounds" loading="lazy"></div><h3><span>BONUS 01 –</span> 20 Quick Fixes for Tricky Sounds</h3><p>The sound just will not come? Look it up and try the next quick fix. With a picture and the sentence to say to the child.</p><span class="incl">Included at no extra cost</span></div>
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-02.webp" width="700" height="990" alt="Bonus 02: My Sound Stories" loading="lazy"></div><h3><span>BONUS 02 –</span> My Sound Stories</h3><p>6 little picture stories, one for each sound. You read aloud, and at each picture the child says the word.</p><span class="incl">Included at no extra cost</span></div>
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-03.webp" width="700" height="990" alt="Bonus 03: The Sound Picture Dictionary" loading="lazy"></div><h3><span>BONUS 03 –</span> The Sound Picture Dictionary</h3><p>Practice words with pictures, sorted by sound and by start, middle and end. Never hunt for words again.</p><span class="incl">Included at no extra cost</span></div>
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-04.webp" width="700" height="990" alt="Bonus 04: Our Sound of the Week" loading="lazy"></div><h3><span>BONUS 04 –</span> Our Sound of the Week</h3><p>Sheets for parents to take home after the session: this is what we practised, and this is what to do this week.</p><span class="incl">Included at no extra cost</span></div>
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-05.webp" width="700" height="990" alt="Bonus 05: Colour and Say" loading="lazy"></div><h3><span>BONUS 05 –</span> Colour and Say</h3><p>Colouring pages full of things with the target sound. The child colours, names and practises without it feeling like practice. Plus star trails and a certificate.</p><span class="incl">Included at no extra cost</span></div>
+      <div class="card"><div class="cover"><img src="./assets/s/bonus-06.webp" width="700" height="990" alt="Bonus 06: School and TA Handover Sheets" loading="lazy"></div><h3><span>BONUS 06 –</span> School and TA Handover Sheets</h3><p>Short sheets for the class teacher or teaching assistant: what to practise, how to say it and what to avoid.</p><span class="incl">Included at no extra cost</span></div>
+    </div>
+    <div class="allin"><b>All 6 bonus resources included</b><p>Included in your pack at no extra cost.</p></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <b>120 visual pages + 6 bonus resources</b>
+    <p>Ready to use in the clinic, in school and at home. One evening of preparing a single sound topic can take longer than the session itself. This is 120 pages already done.</p>
+  </div>
+</div>
+
+<!-- 6b. PARA QUEM -->
+<section class="soft">
+  <div class="wrap">
+    <h2>Is it <em>for you</em>?</h2>
+    <div class="fit">
+      <div class="yes"><h3>Ideal for you if</h3><ul>
+        <li>You are an SLT, in the NHS, in school or in private practice, and work on speech sounds with children.</li>
+        <li>You want one organised set instead of searching in many places.</li>
+        <li>You want to show a child where the sound is made, not only tell them.</li>
+        <li>You send practice home or to school and want clear sheets to give out.</li>
+      </ul></div>
+      <div class="no"><h3>Not for you if</h3><ul>
+        <li>You are looking for a course or training. This is ready-to-use practice material.</li>
+        <li>You want a diagnostic tool. The sound checks are observation sheets, not a diagnosis.</li>
+        <li>You need printed books posted to you. Everything is digital (PDF).</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. OFERTA UNICA -->
+<section class="dark" id="preco">
+  <div class="wrap">
+    <h2>Everything you receive, <em>in one pack</em></h2>
+    <p class="lead">Pay once, use for good and print as often as you need.</p>
+    <div class="plan" id="plano">
+      <span class="tag">THE COMPLETE ATLAS</span>
+      <h3>Visual Speech Sound Atlas</h3>
+      <img class="pimg" src="./assets/s/mockup-pack.webp" width="800" height="647" alt="The Atlas with all six bonus resources" loading="lazy">
+      <p class="price">£27</p>
+      <p class="once">One payment · No subscription</p>
+      <ul class="list">
+        <li><b>120 visual pages</b></li>
+        <li>60 sound cards with mouth pictures and exercises</li>
+        <li>20 listening and minimal-pair pages</li>
+        <li>10 phonological awareness pages</li>
+        <li>6 pattern pages, 6 scenes and 6 sound checks</li>
+        <li>4 home sheets, 4 SLT tools and 4 overviews</li>
+        <li class="bonus">All 6 bonus resources
+          <ul>
+            <li>20 Quick Fixes for Tricky Sounds</li>
+            <li>My Sound Stories</li>
+            <li>The Sound Picture Dictionary</li>
+            <li>Our Sound of the Week</li>
+            <li>Colour and Say</li>
+            <li>School and TA Handover Sheets</li>
+          </ul>
+        </li>
+        <li>PDF files in A4, for printer, tablet, laptop and phone</li>
+        <li>Instant download by email</li>
+      </ul>
+      <a class="btn" href="#preco" data-checkout="complete">Get the Atlas for £27</a>
+      <p class="miniguar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#106431" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg> 14-day money-back guarantee</p>
+      <p class="secure">Secure payment · Instant email access</p>
+    </div>
+    <p class="vat">Price includes VAT where it applies. Digital product, no delivery.</p>
+  </div>
+</section>
+
+<!-- 8. GARANTIA -->
+<section>
+  <div class="wrap">
+    <div class="guar">
+      <svg class="seal" viewBox="0 0 160 160" role="img" aria-label="14-day money-back guarantee"><circle cx="80" cy="80" r="74" fill="#fff6dc" stroke="#ffc94d" stroke-width="6"/><circle cx="80" cy="80" r="60" fill="none" stroke="#e0b53a" stroke-width="2" stroke-dasharray="3 5"/><text x="80" y="82" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="46" fill="#1f2a44">14</text><text x="80" y="104" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="800" font-size="15" fill="#1f2a44">DAYS</text><text x="80" y="124" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-weight="700" font-size="10" fill="#5b6779" letter-spacing="1">MONEY-BACK</text></svg>
+      <h2>14-day money-back guarantee</h2>
+      <p>If the atlas is not for you, email us within 14 days of your purchase and we will refund you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. FAQ -->
+<section class="soft">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>What exactly do I receive?</summary><p>One pack: 120 PDF pages (60 sound cards, 20 listening pages, 10 phonological awareness pages, 6 pattern pages, 6 scenes, 6 sound checks, 4 home sheets, 4 tools and 4 overviews) plus 6 bonus resources.</p></details>
+      <details><summary>Will I get anything by post?</summary><p>No. The atlas is digital. You get PDF files to print yourself or use on screen.</p></details>
+      <details><summary>When do I get the atlas?</summary><p>As soon as your payment is confirmed you receive an email with access. Please also check your spam folder.</p></details>
+      <details><summary>Do I need a printer?</summary><p>Not necessarily. Many pages work well on a tablet. The sound checks are for filling in, and you can print them at a copy shop.</p></details>
+      <details><summary>Is it American English?</summary><p>No. Words, pictures and sounds are in British English. For example, we say lorry, biscuit and wellies. There is no final r in car or door. A page explains accent notes for SLTs.</p></details>
+      <details><summary>Why not just use free resources?</summary><p>Free resources are useful. This pack is organised in one place, built for British English and follows one method from listening to everyday speech, so you do not spend your evening putting it together.</p></details>
+      <details><summary>What age is it for?</summary><p>The pages are designed for work with young children of roughly 4 to 8. Whether and when to work on a sound is your clinical decision.</p></details>
+      <details><summary>I am not an SLT. Can I still use it?</summary><p>Yes, for practice at home. Each sound card shows step by step what to say. If your child sees an SLT, please agree which sound to work on.</p></details>
+      <details><summary>Does the atlas replace speech and language therapy?</summary><p>No. The atlas is practice and demonstration material. It does not replace an assessment or therapy.</p></details>
+      <details><summary>Can I use it in my practice?</summary><p>Yes. You can use it with all the children you work with and print it as often as you like, including in private practice. You may not share or resell the files themselves.</p></details>
+      <details><summary>What if I do not like it?</summary><p>Email us within 14 days of your purchase and you will get your money back.</p></details>
+    </div>
+    <a class="btn" href="#preco">Get the Atlas for £27</a>
+  </div>
+</section>
+
+<!-- 10. RODAPE LEGAL -->
+<footer>
+  <div class="wrap">
+    <b>Visual Speech Sound Atlas · 2026</b>
+    <p>This is digital practice and demonstration material. It does not replace an assessment, therapy or the guidance of a registered speech and language therapist.</p>
+    <!-- Razao social, e-mail de suporte e dados legais do UK: o Lucas fornece. Devem ser iguais aos do checkout. Nao inventar. -->
+    <p id="legal" hidden></p>
+    <nav><a href="#">Terms</a><a href="#">Privacy policy</a><a href="#">Refund policy</a><a href="#">Contact</a></nav>
+  </div>
+</footer>
+
+<dialog id="zoom"><img alt=""><button type="button">Close</button></dialog>
+
+<script>
+// Link da Hotmart do plano unico de 27 libras (o Lucas cola aqui). Enquanto vazio, os botoes levam ao preco.
+const CHECKOUT = { complete: "" };
+document.querySelectorAll("[data-checkout]").forEach(a => {
+  const url = CHECKOUT[a.dataset.checkout];
+  if (url) a.href = url;
+});
+// Dados legais (o Lucas fornece; iguais aos do checkout). Aparecem no rodape so quando preenchidos.
+const LEGAL = { empresa: "", email: "" };
+if (LEGAL.empresa || LEGAL.email) {
+  const p = document.getElementById("legal");
+  p.textContent = [LEGAL.empresa, LEGAL.email].filter(Boolean).join(" · ");
+  p.hidden = false;
+}
+
+const P = "./assets/";
+const seiten = [
+  ["pag-10", "Sound card: sh sounds like s"],
+  ["pag-19", "Listening page: same or different?"],
+  ["pag-14", "Sound card: k sounds like t"],
+  ["pag-41", "Scene: Snow day"],
+  ["pag-05", "Sound card: tongue pushes through the teeth"],
+  ["pag-44", "Sound check: s, sh and ch"],
+  ["pag-06", "Sound card: s sounds like t"],
+  ["pag-16", "Sound card: r sounds like w"]
+];
+const shot = (f, t) => `<button class="shot" type="button" data-full="${P}${f}.webp" aria-label="Enlarge: ${t}"><img src="${P}s/${f}.webp" alt="${t}" width="420" height="594" loading="lazy" decoding="async"></button>`;
+document.getElementById("rail").innerHTML = seiten.map(s => shot(...s)).join("");
+
+const schritte = [
+  ["pag-44", "Check", "See where to start", "See which sounds are there, which are swapped and which are missing.", "Sound checks"],
+  ["pag-19", "Listen", "Hear it before saying it", "Can the child hear the difference? Start with same or different, then minimal pairs.", "Listening pages"],
+  ["pag-10", "Show", "Show the mouth from the side", "Not this, try this, with four steps you can say to the child.", "Sound cards"],
+  ["pag-41", "Practise", "Bring the sound into speech", "Words, sentences, scenes and patterns, from one sound to a whole sentence.", "Words, patterns and scenes"],
+  ["bonus-04", "Take it home", "One sheet for the parent", "Five words and a few minutes a day, with clear instructions.", "Home sheets"]
+];
+document.getElementById("steps").innerHTML = schritte.map(([f, typ, h, p, n], i) => {
+  const full = f.startsWith("pag-") ? `${P}${f}.webp` : `${P}s/${f}.webp`;
+  return `<div class="step"><button class="shot" type="button" data-full="${full}" aria-label="Enlarge: ${typ}"><img src="${P}s/${f}.webp" alt="${typ}" width="420" height="594" loading="lazy" decoding="async"></button><div><small>${i + 1}. ${typ}</small><h3>${h}</h3><p>${p}</p><b class="n">${n}</b></div></div>`;
+}).join("");
+
+document.querySelectorAll('a[href="#preco"]:not([data-checkout])').forEach(a => a.addEventListener("click", e => {
+  e.preventDefault();
+  document.getElementById("plano").scrollIntoView({behavior: "smooth", block: "center"});
+  const best = document.getElementById("plano");
+  best.classList.remove("chama"); void best.offsetWidth; best.classList.add("chama");
+}));
+const dlg = document.getElementById("zoom"), big = dlg.querySelector("img");
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-full]");
+  if (b) { big.src = b.dataset.full; big.alt = b.querySelector("img").alt; dlg.showModal(); }
+  else if (e.target === dlg || e.target.closest("#zoom button")) dlg.close();
+});
+
+const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
+(() => {
+  const rail = document.getElementById("rail"), box = rail.parentElement;
+  let livre = 0, visivel = false;
+  const anda = d => {
+    const passo = rail.querySelector(".shot").offsetWidth + 14, max = rail.scrollWidth - rail.clientWidth;
+    let x = rail.scrollLeft + d * passo;
+    if (d > 0 && rail.scrollLeft >= max - 5) x = 0;
+    if (d < 0 && rail.scrollLeft <= 5) x = max;
+    rail.scrollTo({left: x, behavior: calmo ? "auto" : "smooth"});
+  };
+  const pausa = () => { livre = Date.now() + 6000; };
+  ["pointerdown", "touchstart", "touchmove", "wheel", "keydown"].forEach(ev => box.addEventListener(ev, pausa, {passive: true}));
+  box.querySelector(".ant").addEventListener("click", () => anda(-1));
+  box.querySelector(".prox").addEventListener("click", () => anda(1));
+  new IntersectionObserver(es => { visivel = es[0].isIntersecting; }, {threshold: .35}).observe(rail);
+  if (!calmo) setInterval(() => {
+    if (visivel && !document.hidden && !dlg.open && Date.now() > livre) anda(1);
+  }, 2800);
+})();
+if (!calmo && "IntersectionObserver" in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), {rootMargin: "0px 0px -6% 0px"});
+  document.querySelectorAll("section:not(#preco) h2, section:not(#preco) .lead, .card, .step, .box, .guar, .faq details, .answer, .fit>div").forEach(el => {
+    el.classList.add("rv");
+    if (el.matches("h2, .lead, .answer")) el.classList.add("lado");
+    io.observe(el);
+  });
+}
+</script>
+</body>
+</html>
