@@ -412,10 +412,13 @@ const seiten = [
   ["pag-10", "Sound card: sh sounds like s"],
   ["pag-19", "Listening page: same or different?"],
   ["pag-14", "Sound card: k sounds like t"],
+  ["pag-22", "Minimal pairs: s or sh?"],
   ["pag-41", "Scene: Snow day"],
   ["pag-05", "Sound card: tongue pushes through the teeth"],
+  ["pag-31", "Phonological awareness: rhyme match"],
   ["pag-44", "Sound check: s, sh and ch"],
   ["pag-06", "Sound card: s sounds like t"],
+  ["pag-47", "Home sheet: sound of the week"],
   ["pag-16", "Sound card: r sounds like w"]
 ];
 const shot = (f, t) => `<button class="shot" type="button" data-full="${P}${f}.webp" aria-label="Enlarge: ${t}"><img src="${P}s/${f}.webp" alt="${t}" width="420" height="594" loading="lazy" decoding="async"></button>`;
@@ -426,7 +429,7 @@ const schritte = [
   ["pag-19", "Listen", "Hear it before saying it", "Can the child hear the difference? Start with same or different, then minimal pairs.", "Listening pages"],
   ["pag-10", "Show", "Show the mouth from the side", "Not this, try this, with four steps you can say to the child.", "Sound cards"],
   ["pag-41", "Practise", "Bring the sound into speech", "Words, sentences, scenes and patterns, from one sound to a whole sentence.", "Words, patterns and scenes"],
-  ["bonus-04", "Take it home", "One sheet for the parent", "Five words and a few minutes a day, with clear instructions.", "Home sheets"]
+  ["pag-47", "Take it home", "One sheet for the parent", "Five words and a few minutes a day, with clear instructions.", "Home sheets"]
 ];
 document.getElementById("steps").innerHTML = schritte.map(([f, typ, h, p, n], i) => {
   const full = f.startsWith("pag-") ? `${P}${f}.webp` : `${P}s/${f}.webp`;
